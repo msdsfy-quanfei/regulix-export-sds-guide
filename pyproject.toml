@@ -31,9 +31,9 @@ classifiers = [
 [project.urls]
 Homepage = "https://51ghs.com/software"
 Documentation = "https://51ghs.com/ghs-phrases-multilingual"
-"Export SDS Manual (Read the Docs)" = "https://regulix-export-sds-guide.readthedocs.io/zh-cn/latest/"
-"Global SDS Standards" = "https://51ghs.com/global-sds"
-"40-Language SDS Translation" = "https://51ghs.com/sds-translation"
+"Export SDS Manual" = "https://regulix-export-sds-guide.readthedocs.io/zh-cn/latest/"
+"Global SDS Guides" = "https://51ghs.com/global-sds"
+"SDS Translation" = "https://51ghs.com/sds-translation"
 "Source Repository" = "https://github.com/msdsfy-quanfei/regulix-export-sds-guide"
 
 [project.scripts]
