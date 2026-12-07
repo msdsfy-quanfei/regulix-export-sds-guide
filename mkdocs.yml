@@ -1,0 +1,30 @@
+site_name: 出口化学品多语种 SDS 编制与审单退单排查手册 | Regulix
+site_url: https://regulix-export-sds-guide.readthedocs.io/zh-cn/latest/
+site_description: 面向化工出口制造、外贸单证与企业 EHS 团队的多国 SDS 编制规范、12 大高频审单退单点排查、7 语种法定 H/P 语句核对与 GB/T 48469 XML 自动化校验实务手册。
+site_author: Regulix (51ghs.com)
+repo_url: https://github.com/msdsfy-quanfei/regulix-export-sds-guide
+repo_name: regulix-export-sds-guide
+
+theme:
+  name: material
+  language: zh
+  palette:
+    primary: indigo
+    accent: blue
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+nav:
+  - 手册总览: index.md
+  - 一、出口审单12大退单点排查: audit-checklist.md
+  - 二、多语种法定H/P语句与GHS标签: multilingual-hp-labels.md
+  - 三、欧美日韩巴澳法规差异核查: regional-rules-2026.md
+  - 四、SDS软件与XML结构化校验: xml-and-validator.md
+
+extra:
+  homepage: https://51ghs.com/
